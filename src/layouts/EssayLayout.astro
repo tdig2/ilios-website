@@ -1,0 +1,63 @@
+---
+import BaseLayout from './BaseLayout.astro';
+
+export interface Props {
+  frontmatter: {
+    title: string;
+    description: string;
+    datePublished: string;      // ISO 8601 YYYY-MM-DD
+    dateDisplay?: string;       // Human-readable
+    slug: string;               // e.g. "next-great-building-company"
+    keywords?: string[];
+    about?: string[];
+    mentions?: string[];
+  };
+}
+
+const { frontmatter } = Astro.props;
+const { title, description, datePublished, dateDisplay, slug, keywords, about, mentions } = frontmatter;
+
+const path = `/essays/${slug}/`;
+const site = Astro.site?.toString().replace(/\/$/, '') ?? 'https://ilios-llc.com';
+const canonical = `${site}${path}`;
+
+// JSON-LD Article — author is the Organization, not a Person
+const article = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  description,
+  datePublished,
+  dateModified: datePublished,
+  inLanguage: 'en-US',
+  url: canonical,
+  mainEntityOfPage: canonical,
+  author: {
+    '@type': 'Organization',
+    name: 'Ilios, LLC',
+    url: site,
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: 'Ilios, LLC',
+    url: site,
+  },
+  isAccessibleForFree: true,
+  ...(about ? { about } : {}),
+  ...(mentions ? { mentions } : {}),
+  ...(keywords ? { keywords } : {}),
+};
+---
+
+<BaseLayout title={title} description={description} path={path} ogType="article">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(article)} />
+  <meta slot="head" property="article:published_time" content={datePublished} />
+
+  <article class="prose">
+    <p class="essay-dateline">
+      Essay 01 &middot; <time datetime={datePublished}>{dateDisplay ?? datePublished}</time>
+    </p>
+    <h1>{title}</h1>
+    <slot />
+  </article>
+</BaseLayout>

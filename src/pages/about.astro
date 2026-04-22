@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const title = 'About — Ilios, LLC';
+const description =
+  'Ilios, LLC is an early-stage orchestration company building AI-native infrastructure for the design-to-build industry. A Delaware LLC registered to do business in Maryland.';
+---
+
+<BaseLayout title={title} description={description} path="/about/">
+  <section class="prose">
+    <h1>About Ilios</h1>
+
+    <p>
+      Ilios, LLC is an early-stage orchestration company building AI-native infrastructure for the design-to-build
+      industry. We coordinate the full arc of a construction project &mdash; lot sourcing, financing, architectural
+      design, builder and prefab selection, permitting, and construction &mdash; routing each project to the best-suited
+      suppliers in its market. Our long-term scope is every structure type. Our near-term focus is the American family
+      home.
+    </p>
+
+    <p>
+      Ilios is a Delaware limited liability company, registered to do business in Maryland. We are not yet accepting
+      full projects, but we are in active conversation with builders, manufacturers, designers, and prospective clients.
+      For inquiries, see our <a href="/contact/">contact page</a>.
+    </p>
+  </section>
+</BaseLayout>

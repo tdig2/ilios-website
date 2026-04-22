@@ -1,0 +1,367 @@
+/* ---------------------------------------------------------------
+   Ilios, LLC — single global stylesheet
+   Faceless / institutional. Serif throughout. No tracking.
+--------------------------------------------------------------- */
+
+:root {
+  /* palette */
+  --ink: #14110f;              /* warm near-black for body text */
+  --ink-soft: #3a3632;          /* secondary text */
+  --ink-mute: #706a62;          /* tertiary / dateline */
+  --paper: #f7f3ec;             /* warm white background */
+  --paper-deep: #efe9de;        /* subtle hairlines, wells */
+  --accent: #3a5578;            /* desaturated slate blue for links */
+  --accent-ink: #2a3f5a;        /* hover / visited link */
+  --rule: #d9d2c4;              /* hairline dividers */
+
+  /* typography */
+  --serif: "Charter", "Iowan Old Style", "Iowan", Georgia, "Times New Roman", serif;
+  --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+
+  /* measure */
+  --measure: 38rem;             /* ~ 66 ch at 18px serif */
+  --measure-wide: 52rem;        /* for nav / wide containers */
+
+  /* rhythm */
+  --leading: 1.6;
+  --indent: 1.5em;
+}
+
+/* reset */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+img, svg { max-width: 100%; height: auto; display: block; }
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 112.5%;            /* 18px base */
+  line-height: var(--leading);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------------------------------------------------------------
+   Layout shell
+--------------------------------------------------------------- */
+
+.site {
+  width: 100%;
+  max-width: var(--measure-wide);
+  margin: 0 auto;
+  padding: 2.25rem 1.5rem 4rem;
+  flex: 1;
+}
+
+.site-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 1.5rem;
+  margin-bottom: 3rem;
+  border-bottom: 1px solid var(--rule);
+  font-size: 0.95rem;
+}
+
+.site-nav .brand {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.site-nav .brand:hover { color: var(--ink); }
+
+.site-nav ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-nav a {
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+  text-decoration-thickness: 1px;
+}
+
+.site-footer {
+  width: 100%;
+  max-width: var(--measure-wide);
+  margin: 0 auto;
+  padding: 2rem 1.5rem 2.5rem;
+  border-top: 1px solid var(--rule);
+  color: var(--ink-mute);
+  font-size: 0.85rem;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.site-footer a { color: var(--ink-mute); }
+.site-footer a:hover { color: var(--ink); }
+
+/* ---------------------------------------------------------------
+   Prose
+--------------------------------------------------------------- */
+
+.prose {
+  max-width: var(--measure);
+}
+
+.prose h1 {
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.005em;
+  margin: 0 0 0.5rem 0;
+}
+
+.prose .dek {
+  color: var(--ink-mute);
+  font-style: italic;
+  margin-top: 0;
+  margin-bottom: 2.25rem;
+}
+
+.prose h2 {
+  font-size: 0.82rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--ink-soft);
+  margin: 2.75rem 0 1rem 0;
+  line-height: 1.3;
+}
+
+.prose p {
+  margin: 0 0 1em 0;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  text-indent: var(--indent);
+}
+
+/* first paragraph of the article, and first paragraph after a section head, run flush */
+.prose > p:first-of-type,
+.prose h2 + p,
+.prose .flush,
+.prose .flush + p:first-of-type {
+  text-indent: 0;
+}
+
+.prose a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+}
+
+.prose a:hover {
+  color: var(--accent-ink);
+  text-decoration-thickness: 2px;
+}
+
+.prose hr {
+  border: 0;
+  border-top: 1px solid var(--rule);
+  margin: 2.75rem auto;
+  width: 40%;
+}
+
+.prose blockquote {
+  margin: 1.5rem 0;
+  padding-left: 1.25rem;
+  border-left: 2px solid var(--rule);
+  color: var(--ink-soft);
+  font-style: italic;
+}
+
+.prose em { font-style: italic; }
+.prose strong { font-weight: 600; }
+
+/* Colophon — the italicized trailing block on the essay */
+.prose .colophon,
+.prose blockquote.colophon,
+.prose hr + p em:only-child {
+  /* not all renderers wrap it — handled inline where needed */
+}
+
+.prose .colophon {
+  font-style: italic;
+  color: var(--ink-soft);
+  font-size: 0.95em;
+  margin-top: 2rem;
+}
+.prose .colophon p { text-indent: 0; }
+
+/* Markdown-rendered essays wrap the colophon-like block as just a paragraph
+   — use the --last-em cue for the italicized trailing paragraph */
+.prose > p:last-of-type em:only-child {
+  color: var(--ink-soft);
+}
+
+/* ---------------------------------------------------------------
+   Homepage
+--------------------------------------------------------------- */
+
+.hero h1 {
+  font-size: 1.65rem;
+  font-weight: 500;
+  line-height: 1.35;
+  margin: 0 0 2rem 0;
+  max-width: var(--measure);
+}
+
+/* ---------------------------------------------------------------
+   Contact page
+--------------------------------------------------------------- */
+
+.contact-paths {
+  margin: 2rem 0 1rem 0;
+  padding: 0;
+  list-style: none;
+  max-width: var(--measure);
+}
+
+.contact-paths li {
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--rule);
+}
+.contact-paths li:last-child { border-bottom: 1px solid var(--rule); }
+
+.contact-paths .label {
+  display: block;
+  font-size: 1.1rem;
+  color: var(--ink);
+  text-decoration: none;
+  margin-bottom: 0.4rem;
+}
+.contact-paths .label:hover {
+  color: var(--accent-ink);
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+
+.contact-paths .desc {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  text-indent: 0;
+  margin: 0;
+}
+
+.response-time {
+  color: var(--ink-mute);
+  font-size: 0.9rem;
+  margin-top: 1.5rem;
+  text-indent: 0;
+}
+
+/* ---------------------------------------------------------------
+   Essays index
+--------------------------------------------------------------- */
+
+.essay-list {
+  list-style: none;
+  margin: 2rem 0;
+  padding: 0;
+  max-width: var(--measure);
+}
+
+.essay-list li {
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--rule);
+}
+.essay-list li:last-child { border-bottom: 1px solid var(--rule); }
+
+.essay-list .essay-title {
+  display: block;
+  font-size: 1.15rem;
+  color: var(--ink);
+  text-decoration: none;
+  margin-bottom: 0.35rem;
+}
+.essay-list .essay-title:hover {
+  color: var(--accent-ink);
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+.essay-list .essay-meta {
+  color: var(--ink-mute);
+  font-size: 0.85rem;
+  text-indent: 0;
+  margin: 0;
+}
+
+/* ---------------------------------------------------------------
+   Essay page
+--------------------------------------------------------------- */
+
+.essay-dateline {
+  color: var(--ink-mute);
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  margin-bottom: 1.5rem;
+  text-indent: 0;
+}
+
+/* ---------------------------------------------------------------
+   Responsive
+--------------------------------------------------------------- */
+
+@media (max-width: 600px) {
+  html { font-size: 106.25%; }   /* ~17px */
+  .site { padding: 1.5rem 1.1rem 3rem; }
+  .site-nav { flex-direction: column; gap: 0.6rem; align-items: flex-start; }
+  .site-nav ul { gap: 1rem; flex-wrap: wrap; }
+  .site-footer { padding: 1.5rem 1.1rem 2rem; }
+  .prose h1 { font-size: 1.6rem; }
+  .hero h1 { font-size: 1.35rem; }
+  .prose p { text-align: left; hyphens: none; }   /* justified text is bad on narrow screens */
+}
+
+/* ---------------------------------------------------------------
+   Accessibility
+--------------------------------------------------------------- */
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+
+/* skip link — invisible until focused */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 0.5rem 0.75rem;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+.skip-link:focus { left: 0.5rem; top: 0.5rem; z-index: 100; }

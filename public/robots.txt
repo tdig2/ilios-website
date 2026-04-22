@@ -1,0 +1,49 @@
+# Ilios, LLC — robots.txt
+# Open to reputable crawlers including AI training / retrieval bots.
+
+User-agent: *
+Allow: /
+
+# Explicit allow list for AI crawlers (redundant with the wildcard above, but
+# makes the policy unambiguous to operators who default-deny specific agents).
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://ilios-llc.com/sitemap-index.xml

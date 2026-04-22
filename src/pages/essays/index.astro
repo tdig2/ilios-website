@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = 'Essays — Ilios, LLC';
+const description =
+  'Analytical essays from Ilios on why the design-to-build industry is about to restructure, and what an AI-native orchestration layer means for housing, construction, and American infrastructure.';
+
+const essays = [
+  {
+    slug: 'next-great-building-company',
+    title: "Why the Next Great Building Company Won't Build Anything",
+    dateDisplay: 'April 2026',
+    dateISO: '2026-04-21',
+    number: '01',
+  },
+];
+---
+
+<BaseLayout title={title} description={description} path="/essays/">
+  <section class="prose">
+    <h1>Essays</h1>
+
+    <p>
+      Ilios publishes analytical essays on how the design-to-build industry is restructuring. Each piece is
+      first-principles, numerate, and written to stand alone.
+    </p>
+
+    <ul class="essay-list">
+      {
+        essays.map((e) => (
+          <li>
+            <a class="essay-title" href={`/essays/${e.slug}/`}>
+              Essay #{e.number} &mdash; {e.title}
+            </a>
+            <p class="essay-meta">
+              <time datetime={e.dateISO}>{e.dateDisplay}</time>
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+</BaseLayout>

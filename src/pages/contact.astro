@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const title = 'Contact — Ilios, LLC';
+const description =
+  'Three ways to reach Ilios: project inquiries, supplier inquiries, and everything else. We respond within a few business days.';
+
+const paths = [
+  {
+    label: "I'm exploring a project",
+    href: 'mailto:info@ilios-llc.com?subject=%5BProject%20Inquiry%5D%20%E2%80%94%20ilios-llc.com',
+    desc: 'For homeowners, businesses, or institutions considering a new build, renovation, or addition.',
+  },
+  {
+    label: "I'm a builder, manufacturer, or designer",
+    href: 'mailto:info@ilios-llc.com?subject=%5BSupplier%20Inquiry%5D%20%E2%80%94%20ilios-llc.com',
+    desc: 'For prefab manufacturers, architects, engineers, general contractors, lenders, and specialized trades interested in the Ilios supplier network.',
+  },
+  {
+    label: 'Something else',
+    href: 'mailto:info@ilios-llc.com?subject=%5BGeneral%5D%20%E2%80%94%20ilios-llc.com',
+    desc: 'Investors, press, partners, policy, students, or anyone who doesn\u2019t fit the above.',
+  },
+];
+---
+
+<BaseLayout title={title} description={description} path="/contact/">
+  <section class="prose">
+    <h1>Contact</h1>
+
+    <p>
+      Choose the path that best fits. Each opens a pre-filled email to <a href="mailto:info@ilios-llc.com"
+        >info@ilios-llc.com</a
+      >.
+    </p>
+
+    <ul class="contact-paths">
+      {
+        paths.map((p) => (
+          <li>
+            <a class="label" href={p.href}>
+              {p.label} &rarr;
+            </a>
+            <p class="desc">{p.desc}</p>
+          </li>
+        ))
+      }
+    </ul>
+
+    <p class="response-time">We respond within a few business days.</p>
+  </section>
+</BaseLayout>

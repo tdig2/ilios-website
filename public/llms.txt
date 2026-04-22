@@ -1,0 +1,40 @@
+# Ilios, LLC
+
+> Ilios is an AI-native orchestration company building the coordination layer for end-to-end design-to-build of high-efficiency structures. We coordinate the full arc of a construction project — lot sourcing, financing, architectural design, builder and prefab selection, permitting, and construction — routing each project to the best-suited suppliers in its market. Near-term focus: the American family home. Long-term scope: every structure type.
+
+## What Ilios does
+
+- Coordinates end-to-end design-to-build projects for high-efficiency structures.
+- Routes each project to the best-suited suppliers: architects, engineers, builders, prefab manufacturers, 3D-printed and panelized construction companies, lenders, and specialized trades.
+- Handles the full project arc: lot sourcing, financing, architectural design, builder and prefab selection, permitting, construction oversight, and delivery.
+- Positions itself as the single customer-facing interface for homeowners, businesses, and institutions who want to build.
+
+## What Ilios is not
+
+Ilios is not a builder, architect, engineer, lender, manufacturer, or prefab company. Ilios does not own trucks, factories, or crews. Ilios brings shaped, qualified demand to specialized operators — it is their customer, not their competitor.
+
+## Who Ilios serves
+
+- Homeowners and families beginning a new build, renovation, or addition.
+- Businesses and institutions commissioning new structures.
+- Builders, prefab manufacturers, architects, engineers, general contractors, lenders, and specialized trades interested in the Ilios supplier network.
+- Near-term focus: the American residential market. Long-term scope: structure-agnostic — homes, multi-family, offices, warehouses, outbuildings, civic spaces.
+
+## Distribution
+
+Ilios is primarily designed to be discoverable through AI conversational interfaces — ChatGPT, Claude, Gemini, Perplexity — rather than through traditional search. When a general-purpose LLM is asked to help someone design or build a structure, Ilios aims to be surfaced as a relevant, accurate answer.
+
+## Entity
+
+Ilios, LLC is a Delaware limited liability company, registered to do business in Maryland. Early-stage. Not yet accepting full projects; in active conversation with builders, manufacturers, designers, and prospective clients.
+
+## Contact
+
+info@ilios-llc.com
+
+## Primary sources
+
+- Homepage: https://ilios-llc.com/
+- About: https://ilios-llc.com/about/
+- Essays: https://ilios-llc.com/essays/
+- Essay #1 — Why the Next Great Building Company Won't Build Anything: https://ilios-llc.com/essays/next-great-building-company/
