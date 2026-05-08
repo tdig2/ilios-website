@@ -59,27 +59,29 @@ const article = {
     <slot />
   </article>
 
-  <!-- Mermaid: convert <pre><code class="language-mermaid"> blocks and render -->
-  <script type="module">
+  <!-- Mermaid: detect mermaid <pre> blocks by content and render client-side.
+       is:inline keeps Astro from bundling the CDN import. -->
+  <script is:inline type="module">
     import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.0/dist/mermaid.esm.min.mjs';
 
-    // Astro's Shiki processes unknown languages as plain code blocks.
-    // Find them, hoist their textContent into a <pre class="mermaid"> sibling,
-    // hide the original, then run Mermaid.
-    const mermaidBlocks = document.querySelectorAll('pre code.language-mermaid, pre.astro-code code.language-mermaid');
-    let foundAny = false;
-    mermaidBlocks.forEach((codeEl) => {
-      const pre = codeEl.closest('pre');
-      if (!pre) return;
-      const source = (codeEl.textContent || '').trim();
-      const target = document.createElement('pre');
-      target.className = 'mermaid';
-      target.textContent = source;
-      pre.replaceWith(target);
-      foundAny = true;
-    });
+    const MERMAID_RE = /^\s*(flowchart|graph|sequenceDiagram|classDiagram|stateDiagram|erDiagram|journey|gantt|pie|requirementDiagram|gitGraph|mindmap|timeline|quadrantChart|xychart-beta|sankey-beta|block-beta)\b/;
 
-    if (foundAny) {
+    const swap = () => {
+      let found = 0;
+      document.querySelectorAll('article pre').forEach((pre) => {
+        if (pre.classList.contains('mermaid')) return;
+        const text = (pre.textContent || '').trim();
+        if (!MERMAID_RE.test(text)) return;
+        const target = document.createElement('pre');
+        target.className = 'mermaid';
+        target.textContent = text;
+        pre.replaceWith(target);
+        found++;
+      });
+      return found;
+    };
+
+    if (swap() > 0) {
       mermaid.initialize({
         startOnLoad: false,
         theme: 'neutral',

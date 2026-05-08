@@ -477,9 +477,30 @@ body {
   border-radius: 0;
 }
 
-/* Mermaid: hide source until JS swaps it; once swapped, style the rendered svg */
+/* Mermaid: pre[data-language="mermaid"] is Astro/Shiki's wrapper for the
+   raw source. We override Shiki's dark theme so the fallback (when JS hasn't
+   yet run, or fails) blends with the page rather than showing a black box.
+   Once the client script replaces these with <pre class="mermaid">, the
+   .mermaid rules below kick in and Mermaid renders the SVG. */
+.prose-doc pre[data-language="mermaid"] {
+  background: var(--paper-deep) !important;
+  color: var(--ink-soft) !important;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  padding: 0.9rem 1rem;
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  line-height: 1.5;
+  margin: 1.25rem 0 1.5rem 0;
+  overflow-x: auto;
+}
+.prose-doc pre[data-language="mermaid"] code,
+.prose-doc pre[data-language="mermaid"] span {
+  background: transparent !important;
+  color: inherit !important;
+}
+/* Legacy selector for any plain code-block path */
 .prose-doc pre code.language-mermaid {
-  /* Source kept readable for LLMs / no-JS readers */
   font-family: var(--mono);
   font-size: 0.82rem;
   color: var(--ink-soft);
