@@ -365,3 +365,189 @@ body {
   font-size: 0.9rem;
 }
 .skip-link:focus { left: 0.5rem; top: 0.5rem; z-index: 100; }
+
+/* ---------------------------------------------------------------
+   Reference / document pages — wider measure, tables, code, mermaid
+   Used by ContentPageLayout (e.g. /design-to-build/)
+--------------------------------------------------------------- */
+
+.prose-doc {
+  max-width: var(--measure-wide);
+}
+
+.prose-doc > p,
+.prose-doc > ul,
+.prose-doc > ol,
+.prose-doc h2 + p,
+.prose-doc h3 + p,
+.prose-doc > blockquote {
+  max-width: var(--measure);
+}
+
+/* Reference dek — first paragraph runs flush, italic, slightly muted */
+.prose-doc > p:first-of-type {
+  color: var(--ink-soft);
+  font-style: italic;
+  margin-bottom: 2.25rem;
+}
+
+.prose-doc h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 2rem 0 0.75rem 0;
+  letter-spacing: -0.005em;
+  color: var(--ink);
+}
+
+/* Lists */
+.prose-doc ul,
+.prose-doc ol {
+  margin: 0.5rem 0 1.25rem 0;
+  padding-left: 1.4rem;
+}
+.prose-doc li {
+  margin: 0.25rem 0;
+  text-indent: 0;
+}
+.prose-doc li > p {
+  text-indent: 0;
+  margin: 0.25rem 0;
+}
+
+/* Tables */
+.prose-doc table {
+  width: 100%;
+  max-width: var(--measure-wide);
+  border-collapse: collapse;
+  margin: 1.5rem 0 2rem 0;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+.prose-doc thead th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--ink);
+  border-bottom: 1.5px solid var(--ink-soft);
+  padding: 0.55rem 0.75rem;
+  background: transparent;
+  vertical-align: bottom;
+}
+.prose-doc tbody td {
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+  text-indent: 0;
+  color: var(--ink-soft);
+}
+.prose-doc tbody tr:hover td {
+  background: var(--paper-deep);
+}
+.prose-doc table p {
+  text-indent: 0;
+  margin: 0;
+}
+.prose-doc table strong {
+  color: var(--ink);
+}
+
+/* Inline code */
+.prose-doc code {
+  font-family: var(--mono);
+  font-size: 0.88em;
+  background: var(--paper-deep);
+  padding: 0.08em 0.35em;
+  border-radius: 3px;
+  color: var(--ink);
+}
+
+/* Code blocks (non-mermaid) */
+.prose-doc pre:not(.mermaid) {
+  background: var(--paper-deep);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  padding: 0.9rem 1rem;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin: 1.25rem 0 1.5rem 0;
+}
+.prose-doc pre:not(.mermaid) code {
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+}
+
+/* Mermaid: hide source until JS swaps it; once swapped, style the rendered svg */
+.prose-doc pre code.language-mermaid {
+  /* Source kept readable for LLMs / no-JS readers */
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+.prose-doc pre.mermaid {
+  background: transparent;
+  border: 0;
+  padding: 1rem 0;
+  margin: 1.25rem 0 1.75rem 0;
+  text-align: center;
+  overflow-x: auto;
+  /* Pre-render: keep text legible */
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+  white-space: pre-wrap;
+}
+.prose-doc pre.mermaid svg {
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto;
+}
+/* Once Mermaid renders, the <pre> contains an svg — drop the pre-text styling */
+.prose-doc pre.mermaid:has(svg) {
+  white-space: normal;
+  font-family: var(--serif);
+  color: var(--ink);
+}
+
+/* hr in long doc — slightly different feel from essays */
+.prose-doc hr {
+  width: 30%;
+  margin: 2.5rem auto;
+}
+
+/* Trailing colophon paragraph (last italic block) */
+.prose-doc > p:last-of-type {
+  font-style: italic;
+  color: var(--ink-soft);
+  font-size: 0.95em;
+  margin-top: 2rem;
+  text-indent: 0;
+}
+
+/* Blockquote in doc — quieter than essay */
+.prose-doc blockquote {
+  font-size: 0.95em;
+  margin: 1.25rem 0;
+}
+
+/* Mobile: tables get a horizontal scroll wrapper */
+@media (max-width: 700px) {
+  .prose-doc {
+    /* Allow tables to break out a bit */
+  }
+  .prose-doc table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+    font-size: 0.85rem;
+  }
+  .prose-doc table thead,
+  .prose-doc table tbody {
+    display: table;
+    width: max-content;
+    min-width: 100%;
+  }
+  .prose-doc h3 {
+    font-size: 1rem;
+  }
+}

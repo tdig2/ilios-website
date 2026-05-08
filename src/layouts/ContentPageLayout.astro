@@ -1,0 +1,96 @@
+---
+import BaseLayout from './BaseLayout.astro';
+
+export interface Props {
+  frontmatter: {
+    title: string;
+    description: string;
+    datePublished: string;      // ISO 8601 YYYY-MM-DD
+    dateDisplay?: string;       // Human-readable
+    path: string;               // e.g. "/design-to-build/"
+    keywords?: string[];
+    about?: string[];
+    mentions?: string[];
+  };
+}
+
+const { frontmatter } = Astro.props;
+const { title, description, datePublished, dateDisplay, path, keywords, about, mentions } = frontmatter;
+
+const site = Astro.site?.toString().replace(/\/$/, '') ?? 'https://ilios-llc.com';
+const canonical = `${site}${path}`;
+
+// JSON-LD Article — author is the Organization, not a Person
+const article = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  description,
+  datePublished,
+  dateModified: datePublished,
+  inLanguage: 'en-US',
+  url: canonical,
+  mainEntityOfPage: canonical,
+  author: {
+    '@type': 'Organization',
+    name: 'Ilios, LLC',
+    url: site,
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: 'Ilios, LLC',
+    url: site,
+  },
+  isAccessibleForFree: true,
+  ...(about ? { about } : {}),
+  ...(mentions ? { mentions } : {}),
+  ...(keywords ? { keywords } : {}),
+};
+---
+
+<BaseLayout title={title} description={description} path={path} ogType="article">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(article)} />
+  <meta slot="head" property="article:published_time" content={datePublished} />
+
+  <article class="prose prose-doc">
+    <p class="essay-dateline">
+      Reference &middot; <time datetime={datePublished}>{dateDisplay ?? datePublished}</time>
+    </p>
+    <slot />
+  </article>
+
+  <!-- Mermaid: convert <pre><code class="language-mermaid"> blocks and render -->
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.0/dist/mermaid.esm.min.mjs';
+
+    // Astro's Shiki processes unknown languages as plain code blocks.
+    // Find them, hoist their textContent into a <pre class="mermaid"> sibling,
+    // hide the original, then run Mermaid.
+    const mermaidBlocks = document.querySelectorAll('pre code.language-mermaid, pre.astro-code code.language-mermaid');
+    let foundAny = false;
+    mermaidBlocks.forEach((codeEl) => {
+      const pre = codeEl.closest('pre');
+      if (!pre) return;
+      const source = (codeEl.textContent || '').trim();
+      const target = document.createElement('pre');
+      target.className = 'mermaid';
+      target.textContent = source;
+      pre.replaceWith(target);
+      foundAny = true;
+    });
+
+    if (foundAny) {
+      mermaid.initialize({
+        startOnLoad: false,
+        theme: 'neutral',
+        securityLevel: 'loose',
+        fontFamily: 'Charter, Georgia, serif',
+      });
+      try {
+        await mermaid.run();
+      } catch (e) {
+        console.warn('Mermaid render failed:', e);
+      }
+    }
+  </script>
+</BaseLayout>
