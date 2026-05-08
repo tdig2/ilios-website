@@ -79,14 +79,14 @@ Ilios's role is the orchestration layer. The map below is the territory it opera
 
 ```mermaid
 flowchart LR
-    P0["Phase 0\nIntent"] --> P1["Phase 1\nSite"]
-    P1 --> P2["Phase 2\nDesign"]
-    P2 --> P3["Phase 3\nEntitlements"]
-    P3 --> P5["Phase 5\nConstruction"]
-    P5 --> P6["Phase 6\nQA & Commissioning"]
-    P6 --> P7["Phase 7\nOccupancy & Performance"]
+    P0["Phase 0<br/>Intent"] --> P1["Phase 1<br/>Site"]
+    P1 --> P2["Phase 2<br/>Design"]
+    P2 --> P3["Phase 3<br/>Entitlements"]
+    P3 --> P5["Phase 5<br/>Construction"]
+    P5 --> P6["Phase 6<br/>QA & Commissioning"]
+    P6 --> P7["Phase 7<br/>Occupancy & Performance"]
 
-    P4["Phase 4\nFinancing\n(parallel)"] -.-> P1
+    P4["Phase 4<br/>Financing<br/>(parallel)"] -.-> P1
     P4 -.-> P2
     P4 -.-> P3
     P4 -.-> P5
@@ -149,14 +149,14 @@ The most consequential decision in Phase 2 is the structure system — the build
 
 ```mermaid
 flowchart TD
-    Start["Site + program known"] --> Q1{"Lot access for\nlarge trailers?"}
-    Q1 -- "Yes" --> Q2{"Schedule\npriority?"}
-    Q1 -- "No" --> StickPanel["Stick or panelized\non-site"]
-    Q2 -- "High" --> Modular["Volumetric modular\n(60–80% factory)"]
-    Q2 -- "Moderate" --> Q3{"Performance\npriority?"}
+    Start["Site + program known"] --> Q1{"Lot access for<br/>large trailers?"}
+    Q1 -- "Yes" --> Q2{"Schedule<br/>priority?"}
+    Q1 -- "No" --> StickPanel["Stick or panelized<br/>on-site"]
+    Q2 -- "High" --> Modular["Volumetric modular<br/>(60–80% factory)"]
+    Q2 -- "Moderate" --> Q3{"Performance<br/>priority?"}
     Q3 -- "Envelope-led" --> Panel["Panelized walls + roof"]
     Q3 -- "Mass / longevity" --> ICFMass["ICF or mass timber"]
-    Q2 -- "Low" --> Q4{"Climate /\nlocal labor?"}
+    Q2 -- "Low" --> Q4{"Climate /<br/>local labor?"}
     Q4 -- "Cold + skilled" --> Stick["Site-built stick"]
     Q4 -- "Hot-humid" --> ICF2["ICF / hybrid"]
 ```
@@ -188,16 +188,16 @@ The entitlement stack, in rough sequence:
 
 ```mermaid
 flowchart TD
-    A["Zoning compliance check"] --> B{"By-right or\ndiscretionary?"}
-    B -- "By-right" --> C["Site plan\n(if required)"]
-    B -- "Discretionary" --> D["Variance / SE / rezoning\n(months to years)"]
+    A["Zoning compliance check"] --> B{"By-right or<br/>discretionary?"}
+    B -- "By-right" --> C["Site plan<br/>(if required)"]
+    B -- "Discretionary" --> D["Variance / SE / rezoning<br/>(months to years)"]
     D --> C
     C --> E["Stormwater / grading"]
     E --> F["Building permit"]
-    F --> G["Trade permits\n(MEP)"]
-    F --> H["Environmental\n(wetlands, MS4, NPDES)"]
-    F --> I["Historic / design review\n(if applicable)"]
-    F --> J["HOA / DRB\n(if applicable)"]
+    F --> G["Trade permits<br/>(MEP)"]
+    F --> H["Environmental<br/>(wetlands, MS4, NPDES)"]
+    F --> I["Historic / design review<br/>(if applicable)"]
+    F --> J["HOA / DRB<br/>(if applicable)"]
 ```
 
 **Typical timelines (high variance, U.S. averages):**
@@ -222,10 +222,10 @@ Financing runs alongside Phases 1 through 5. The capital structure decision is m
 flowchart LR
     Land["Lot acquisition"] --> Lot["Lot loan / cash"]
     Lot --> Const["Construction loan"]
-    Const --> Take["Take-out\n(mortgage refi)"]
+    Const --> Take["Take-out<br/>(mortgage refi)"]
 
-    Land2["Lot acquisition"] --> CtoP["Construction-to-perm\n(one-time close)"]
-    CtoP --> Done["Mortgage in place\nfrom closing"]
+    Land2["Lot acquisition"] --> CtoP["Construction-to-perm<br/>(one-time close)"]
+    CtoP --> Done["Mortgage in place<br/>from closing"]
 ```
 
 Two paths. The two-loan path: lot loan, then construction loan, then refi to permanent mortgage at completion. Three closings, three sets of fees, rate risk between loans. The one-time close (construction-to-permanent): single closing at Phase 1, lot purchase plus construction draws plus perm conversion at completion. Locks rate at start. Most owner-occupied single-family new builds use this.
