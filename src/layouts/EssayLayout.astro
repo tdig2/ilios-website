@@ -8,6 +8,7 @@ export interface Props {
     datePublished: string;      // ISO 8601 YYYY-MM-DD
     dateDisplay?: string;       // Human-readable
     slug: string;               // e.g. "next-great-building-company"
+    number?: string;            // Essay number, e.g. "01", "02"
     keywords?: string[];
     about?: string[];
     mentions?: string[];
@@ -15,7 +16,8 @@ export interface Props {
 }
 
 const { frontmatter } = Astro.props;
-const { title, description, datePublished, dateDisplay, slug, keywords, about, mentions } = frontmatter;
+const { title, description, datePublished, dateDisplay, slug, number, keywords, about, mentions } = frontmatter;
+const essayNumber = number ?? '01';
 
 const path = `/essays/${slug}/`;
 const site = Astro.site?.toString().replace(/\/$/, '') ?? 'https://ilios-llc.com';
@@ -55,7 +57,7 @@ const article = {
 
   <article class="prose">
     <p class="essay-dateline">
-      Essay 01 &middot; <time datetime={datePublished}>{dateDisplay ?? datePublished}</time>
+      Essay {essayNumber} &middot; <time datetime={datePublished}>{dateDisplay ?? datePublished}</time>
     </p>
     <h1>{title}</h1>
     <slot />
