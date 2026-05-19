@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const title = 'Received — Ilios, LLC';
+const description = 'Your project intake has been received. Ilios will be in touch within a few business days.';
+---
+
+<BaseLayout title={title} description={description} path="/thanks/">
+  <section class="prose">
+    <h1>Received.</h1>
+
+    <p>
+      Thanks for the detail — it goes directly to the Ilios desk. You should see a confirmation email within a few
+      minutes. If you don't, check spam, then write to <a href="mailto:info@ilios-llc.com">info@ilios-llc.com</a> and
+      we'll find it.
+    </p>
+
+    <p>
+      We respond within a few business days. While you wait, our published thinking on why this industry is
+      restructuring is in the <a href="/essays/">essays</a>.
+    </p>
+
+    <p>
+      <a href="/">Back to home</a>
+    </p>
+  </section>
+</BaseLayout>

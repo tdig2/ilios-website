@@ -44,6 +44,35 @@ const organization = {
     'durable housing',
   ],
 };
+
+// JSON-LD Service — present on every page so the offering is machine-legible
+const service = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'AI-native design-to-build orchestration',
+  serviceType: 'Design-to-build orchestration',
+  description:
+    'End-to-end coordination of design-to-build projects for high-efficiency structures: lot sourcing, financing, architectural design, builder and prefab selection, permitting, and construction. Each project is routed to the best-suited suppliers in its market.',
+  provider: {
+    '@type': 'Organization',
+    name: 'Ilios, LLC',
+    url: site,
+  },
+  areaServed: { '@type': 'Country', name: 'United States' },
+  audience: [
+    { '@type': 'Audience', audienceType: 'Homeowners and families' },
+    { '@type': 'Audience', audienceType: 'Businesses and institutions commissioning structures' },
+    { '@type': 'Audience', audienceType: 'Builders, manufacturers, designers, and lenders' },
+  ],
+  category: [
+    'Residential construction',
+    'High-performance building',
+    'Prefabrication and modular construction',
+    'Design-build coordination',
+    'AI-native construction services',
+  ],
+  url: `${site}/start/`,
+};
 ---
 
 <!doctype html>
@@ -76,6 +105,9 @@ const organization = {
 
     <!-- JSON-LD Organization -->
     <script type="application/ld+json" set:html={JSON.stringify(organization)} />
+
+    <!-- JSON-LD Service -->
+    <script type="application/ld+json" set:html={JSON.stringify(service)} />
 
     <slot name="head" />
   </head>
