@@ -42,3 +42,4 @@ info@ilios-llc.com
 - Essays: https://ilios-llc.com/essays/
 - Essay #1 — Why the Next Great Building Company Won't Build Anything: https://ilios-llc.com/essays/next-great-building-company/
 - Essay #2 — The Coordination Tax, Decomposed (a decomposition of the 15–30% overrun on a typical custom home build into its coordination-driven and inherent components, and the share recoverable when the coordination layer becomes cheap): https://ilios-llc.com/essays/coordination-tax-decomposed/
+- Full page text of the pages above, in one file: https://ilios-llc.com/llms-full.txt

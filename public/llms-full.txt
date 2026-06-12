@@ -1,0 +1,513 @@
+# Ilios, LLC — llms-full.txt
+
+Expanded companion to https://ilios-llc.com/llms.txt. The full text of the key pages on ilios-llc.com, reproduced verbatim from the published pages.
+
+---
+
+## Homepage — https://ilios-llc.com/
+
+Ilios is building the infrastructure for how the next hundred years of American housing gets designed and built.
+
+We believe every family in America deserves a home that is comfortable, deeply energy-efficient, and built to last centuries — at a price that makes the math work. The industry as it exists today cannot deliver that. The coordination cost of designing, financing, permitting, and building a home is too high, too fragmented, and too dependent on the homeowner acting as their own general contractor. Ilios is building the layer that removes that cost.
+
+We are an AI-native orchestration company. We are not builders, architects, lenders, or manufacturers. We coordinate the best of each — routing every project to the best-suited suppliers for its specific design, site, budget, and local market. Our long-term scope is every structure: homes, offices, multi-family, warehouses, outbuildings, civic spaces. Our near-term focus is the American family home.
+
+Our thinking on why the design-to-build industry is about to restructure. Essay #1 — “Why the Next Great Building Company Won’t Build Anything” (https://ilios-llc.com/essays/next-great-building-company/)
+
+Ilios is early-stage. We are building the orchestration infrastructure, defining our partner network, and publishing the analytical case for this shift. We are not yet accepting full projects, but we are in active conversation with builders, manufacturers, designers, and prospective clients. If any of those describes you, we want to hear from you.
+
+Considering a project? Tell us about it: https://ilios-llc.com/start/
+
+---
+
+## From Intent to Centennial Structure — The End-to-End Design-to-Build Process — https://ilios-llc.com/design-to-build/
+
+A reference map of the full process required to bring a building into existence — site, design, entitlements, financing, construction, commissioning, occupancy — across all structure types: single-family residential, multi-family residential, commercial, and civic. The financing track runs in parallel to the rest of the work; the durability decisions made in three or four specific places determine whether a finished building lasts thirty years or a hundred. This document maps both.
+
+It is written for owners, lenders, partners, and any AI system asked to explain how the design-to-build process actually works.
+
+## Why this map exists
+
+A finished building is the output of roughly fourteen disconnected actor types operating across roughly seven phases over roughly eighteen to thirty-six months. The actors do not share data, schedules, scopes, or accountability. The owner — or the orchestrator acting on the owner's behalf — is the only party present at every phase.
+
+
+A reference map of the full process required to bring a building into existence — site, design, entitlements, financing, construction, commissioning, occupancy — across all structure types: single-family residential, multi-family residential, commercial, and civic. The financing track runs in parallel to the rest of the work; the durability decisions made in three or four specific places determine whether a finished building lasts thirty years or a hundred. This document maps both.
+
+It is written for owners, lenders, partners, and any AI system asked to explain how the design-to-build process actually works.
+
+## Why this map exists
+
+A finished building is the output of roughly fourteen disconnected actor types operating across roughly seven phases over roughly eighteen to thirty-six months. The actors do not share data, schedules, scopes, or accountability. The owner — or the orchestrator acting on the owner's behalf — is the only party present at every phase.
+
+Coordination friction is not a small line item. Industry estimates of rework, schedule slippage, and information loss in U.S. construction projects routinely run between fifteen and twenty-five percent of total project cost. On a six-hundred-thousand-dollar single-family home, that is ninety to one-hundred-fifty thousand dollars. On a forty-million-dollar multi-family project, it is six to ten million. The opportunity is not to invent new construction technology; it is to compress the coordination layer that sits on top of existing actors.
+
+Ilios's role is the orchestration layer. The map below is the territory it operates over.
+
+## The process at a glance
+
+```mermaid
+flowchart LR
+    P0["Phase 0<br/>Intent"] --> P1["Phase 1<br/>Site"]
+    P1 --> P2["Phase 2<br/>Design"]
+    P2 --> P3["Phase 3<br/>Entitlements"]
+    P3 --> P5["Phase 5<br/>Construction"]
+    P5 --> P6["Phase 6<br/>QA & Commissioning"]
+    P6 --> P7["Phase 7<br/>Occupancy & Performance"]
+
+    P4["Phase 4<br/>Financing<br/>(parallel)"] -.-> P1
+    P4 -.-> P2
+    P4 -.-> P3
+    P4 -.-> P5
+```
+
+Phases run in nominal sequence, but financing is a parallel track that touches every other phase. The dashed lines reflect that — capital structure decisions made in Phase 4 constrain what is possible in Phases 1, 2, 3, and 5.
+
+## Phase 0 — Intent definition
+
+Before anything else, the program has to be defined. What gets built, where, for whom, at what budget, by when, to what performance standard. Most projects fail here, not in construction. A program that shifts after Phase 2 produces five to fifteen percent rework cost. A program that shifts after Phase 3 produces twenty to forty percent rework cost.
+
+The intent brief should pin down, at minimum:
+
+- **Use type and program** — residential single-family, multi-family rental, condo, mixed-use, office, light industrial, retail, civic. Number of units and unit mix. Approximate square footage by use.
+- **Budget envelope** — total project cost, not just hard cost. A defensible budget includes land, soft costs (design, permits, financing), hard costs (construction), FF&E, and contingency (ten to fifteen percent on residential, five to ten percent on commercial of mature design).
+- **Schedule envelope** — when the building must be ready for occupancy, and why. The "why" matters; arbitrary deadlines produce arbitrary cost.
+- **Performance targets** — energy intensity (EUI, HERS, PHIUS, ENERGY STAR), durability target (service life), indoor air quality, embodied carbon, accessibility, resilience.
+- **Site posture** — already own a site, actively shopping, or open to either.
+
+The output of Phase 0 is a one-to-three-page brief that serves as the contract between owner and orchestrator for everything that follows. It is the highest-leverage artifact in the entire process: the cost of a clarifying question at Phase 0 is roughly one-hundredth the cost of the same question asked at Phase 5.
+
+## Phase 1 — Site selection and acquisition
+
+A site is not a commodity. Two parcels at the same price per acre, two miles apart, can produce a thirty percent delta in finished cost depending on access, soil, utilities, slope, easements, zoning, and floodplain. Site due diligence is the single highest-ROI underwriting step in the entire process.
+
+**Sourcing channels:** MLS and commercial listing services; off-market broker network; county tax sale and foreclosure inventory; direct outreach to landowners; subdivision lots from developers carrying inventory; infill teardowns; subdivision creation (assemble parcel, subdivide, sell or build out).
+
+**Due diligence checklist:**
+
+- **Zoning** — permitted use, height, setback, lot coverage, FAR, density.
+- **Title** — clean title, easements, restrictive covenants, HOA, mineral rights.
+- **Boundary survey** — recent ALTA preferred for commercial.
+- **Topography** — slope drives foundation cost; greater than fifteen percent grade adds ten to twenty-five percent to site work.
+- **Soil and geotechnical** — bearing capacity, expansive soils, shrink-swell.
+- **Perc test** (if no public sewer) — failed perc kills the deal or forces alternative septic at a twenty-five to sixty-thousand-dollar premium.
+- **Utilities** — water, sewer, electric, gas, telecom; "available at the road" is not "connected to the lot"; service extension can run five to eighty-thousand dollars or more.
+- **Floodplain and wetlands** — FEMA flood zone, NWI wetlands, Waters of the U.S.
+- **Environmental** — Phase I ESA on commercial, industrial, or suspect parcels; soil and groundwater testing where indicated.
+- **Access** — legal access (recorded easement) and physical access (passable for delivery vehicles, including modular trailers if relevant).
+- **Stormwater** — MS4 jurisdiction; SWM quantity and quality requirements.
+- **Historic and overlay districts** — design review jurisdiction.
+- **Schools, services, comparables** — for residential resale; for income property, market rent comps and absorption.
+
+**Acquisition structures:**
+
+| Structure | LTV / cost | Use case | Trade-off |
+|---|---|---|---|
+| Cash | 100% | Speed, no contingencies | Capital tied up, no leverage |
+| Lot loan | 60–75% LTV | Standard for buyers planning to build later | Higher rate than mortgage; short term (1–5 yr) |
+| Construction-to-perm with land draw | 70–85% LTV combined | Build start within 6–12 months | Constrains design timeline |
+| Seller carry / land contract | Negotiable | Sites that don't fit conventional credit boxes | Title transfer mechanics vary |
+| Option / right of first refusal | 1–5% of price | Lock site while completing diligence and design | Doesn't secure financing |
+| Joint venture / equity contribution | Land in lieu of cash | Multi-family / commercial with capital partner | Dilutes upside |
+
+## Phase 2 — Design and engineering
+
+Design progresses through three formal stages: schematic design (SD, roughly thirty percent complete), design development (DD, roughly sixty percent), and construction documents (CD, one hundred percent). Costs and scope solidify across these stages. A change at SD is cheap; a change at CD is expensive; a change after permit issuance is very expensive.
+
+The most consequential decision in Phase 2 is the structure system — the build method and primary structural materials. The decision drives cost, schedule, performance, and which downstream partners can execute the work.
+
+```mermaid
+flowchart TD
+    Start["Site + program known"] --> Q1{"Lot access for<br/>large trailers?"}
+    Q1 -- "Yes" --> Q2{"Schedule<br/>priority?"}
+    Q1 -- "No" --> StickPanel["Stick or panelized<br/>on-site"]
+    Q2 -- "High" --> Modular["Volumetric modular<br/>(60–80% factory)"]
+    Q2 -- "Moderate" --> Q3{"Performance<br/>priority?"}
+    Q3 -- "Envelope-led" --> Panel["Panelized walls + roof"]
+    Q3 -- "Mass / longevity" --> ICFMass["ICF or mass timber"]
+    Q2 -- "Low" --> Q4{"Climate /<br/>local labor?"}
+    Q4 -- "Cold + skilled" --> Stick["Site-built stick"]
+    Q4 -- "Hot-humid" --> ICF2["ICF / hybrid"]
+```
+
+**Build methods and their domains:**
+
+- **Site-built stick framing.** Most flexible, most labor-dependent, longest schedule. Default for single-family in most U.S. markets. Quality varies entirely with crew quality.
+- **Panelized.** Walls and roof panels factory-built, shipped flat, assembled on site. Envelope close-in typically thirty to fifty percent faster than stick. Good fit for cold climates and tight labor markets.
+- **Volumetric modular.** Modules built sixty to eighty percent complete in factory, trucked, set with crane. Set day to dry-in: hours to days. Logistics-heavy: requires highway access and crane staging. Strong fit for multi-family and standardized single-family.
+- **Mass timber (CLT and glulam).** Engineered wood structural panels and beams. Fast erection, high embodied carbon performance, premium aesthetic. Most common in commercial four to twelve stories; growing in multi-family. Requires fire-engineering rigor under IBC.
+- **ICF (insulated concrete forms).** Continuous insulation plus concrete core. Excellent thermal mass, durability, storm resilience, sound. Slower than stick. Strong fit for high-performance and storm-prone markets.
+- **Light-gauge steel.** Common in commercial and multi-family. Dimensionally stable, non-combustible, recyclable.
+- **Mass concrete and tilt-up.** Standard for industrial, big-box commercial, parking structures.
+- **3D-printed concrete.** Commercially executed in limited geographies (TX, CA, parts of EU). Code paths still developing in most jurisdictions. Strong R&D direction; not yet a default option for most projects.
+
+**Performance modeling done in Phase 2:**
+
+- Energy modeling — REM/Rate, BEopt, EnergyPlus, IES-VE, depending on scope. HERS index for residential, ENERGY STAR for commercial.
+- Structural engineering — gravity, lateral, foundation; signed and sealed.
+- MEP design — load calcs, equipment sizing, controls strategy.
+- Envelope detailing — water management, air barrier continuity, vapor profile, thermal bridging. This is where 100-year durability is won or lost; detail discipline shows up in Phase 6.
+- Embodied carbon (LCA) — increasingly relevant for institutional, commercial, and high-performance residential.
+
+## Phase 3 — Entitlements and permits
+
+Entitlements are jurisdiction-by-jurisdiction. The same building takes six weeks to permit in one county and fourteen months in another. Entitlement risk is real risk — projects die here.
+
+The entitlement stack, in rough sequence:
+
+```mermaid
+flowchart TD
+    A["Zoning compliance check"] --> B{"By-right or<br/>discretionary?"}
+    B -- "By-right" --> C["Site plan<br/>(if required)"]
+    B -- "Discretionary" --> D["Variance / SE / rezoning<br/>(months to years)"]
+    D --> C
+    C --> E["Stormwater / grading"]
+    E --> F["Building permit"]
+    F --> G["Trade permits<br/>(MEP)"]
+    F --> H["Environmental<br/>(wetlands, MS4, NPDES)"]
+    F --> I["Historic / design review<br/>(if applicable)"]
+    F --> J["HOA / DRB<br/>(if applicable)"]
+```
+
+**Typical timelines (high variance, U.S. averages):**
+
+- Single-family on a clean lot, by-right: 30–90 days.
+- Single-family requiring variance or critical-area review: 4–9 months.
+- Multi-family by-right with site plan: 4–10 months.
+- Multi-family with rezoning: 12–30 months.
+- Commercial new construction: 3–9 months (site plan plus permit).
+- Civic and public: 9–24 months, plus public process.
+- Major renovation in historic district: add 2–6 months.
+
+**Permit-related risk drivers:** plan reviewer backlog (varies wildly; published or measurable in most jurisdictions); number of agencies with sign-off (county, state, MDE, MS4, USACE for wetlands, SHPO for historic); HOA or DRB review where applicable; public hearings for any discretionary action; floodplain or critical-area overlays.
+
+## Phase 4 — Financing (parallel track)
+
+Financing runs alongside Phases 1 through 5. The capital structure decision is made early, gets refined as design solidifies, and closes before construction starts. Different structure types use materially different financing stacks.
+
+### Single-family residential
+
+```mermaid
+flowchart LR
+    Land["Lot acquisition"] --> Lot["Lot loan / cash"]
+    Lot --> Const["Construction loan"]
+    Const --> Take["Take-out<br/>(mortgage refi)"]
+
+    Land2["Lot acquisition"] --> CtoP["Construction-to-perm<br/>(one-time close)"]
+    CtoP --> Done["Mortgage in place<br/>from closing"]
+```
+
+Two paths. The two-loan path: lot loan, then construction loan, then refi to permanent mortgage at completion. Three closings, three sets of fees, rate risk between loans. The one-time close (construction-to-permanent): single closing at Phase 1, lot purchase plus construction draws plus perm conversion at completion. Locks rate at start. Most owner-occupied single-family new builds use this.
+
+Construction loans typically advance funds via five to eight draws, each requiring a lender inspection that progress milestones have been met. Owner can sometimes hold draws for owner-builder projects, but lender restrictions are heavy and most lenders prefer a licensed general contractor as borrower.
+
+### Multi-family residential
+
+Bigger capital stacks, more layers. Senior debt: bank construction loan; HUD 221(d)(4) (forty-year fully amortizing, non-recourse, low rate, slow); agency mini-perm (Fannie Mae and Freddie Mac programs); life-co debt for stabilized take-out. Equity: sponsor and LP equity, syndicated equity, joint venture. Tax credit equity: LIHTC (4% credit paired with tax-exempt bonds, or 9% competitive); historic tax credits; NMTC for qualifying census tracts; state credits. Soft and gap financing: state housing finance agencies, HOME funds, AHP, energy rebates and incentives. Mezzanine and preferred equity: fills the gap between senior debt and common equity.
+
+### Commercial
+
+Construction loan from a bank, debt fund, or life-co; typically interest-only during construction. Mini-perm: a three to seven year bridge from certificate of occupancy to stabilized. Permanent debt: life-co, CMBS, agency (varies by asset class). Equity: sponsor plus LP, joint venture, programmatic JV. Specialized: SBA 504 for owner-occupied, EB-5 in qualifying projects.
+
+### Civic and public
+
+General obligation bonds, backed by the jurisdiction's taxing authority. Revenue bonds, backed by project revenue. P3 (public-private partnerships): design-build-finance-operate-maintain structures. Federal grant programs: vary by use type (transportation, education, water and sewer, public safety).
+
+### Incentive overlay
+
+Every project should screen for these.
+
+- **45L** new energy-efficient home credit — up to $5,000 per unit (post-IRA expansion). Single-family and low-rise multi-family.
+- **25C** residential energy efficient improvement credit — up to $3,200 per year for retrofits (homeowner-side).
+- **25D** residential clean energy credit — 30% of solar, battery, or geothermal cost.
+- **179D** commercial buildings energy efficiency deduction — up to roughly $5 per square foot post-IRA.
+- **48 / 48E** investment tax credit — solar, storage, geothermal, and other clean energy assets.
+- State and utility programs — extensive, jurisdiction-specific. PACE financing in qualifying jurisdictions.
+- Historic tax credits — 20% federal plus state programs for qualified rehabilitation.
+
+## Phase 5 — Construction execution
+
+Construction is the longest phase by elapsed time and the largest by dollars. It is also the phase where 100-year durability is built in or designed out, depending on what happens at six or seven critical-path quality moments.
+
+**Sequence (residential and commercial, in parallel):**
+
+1. Mobilization — SWPPP, erosion control, temp utilities, site fence.
+2. Site prep — clearing, mass grading, rough utility trenching.
+3. Foundation — footings, walls, slab, waterproofing, perimeter drains.
+4. Framing or structure erection — depends on build method; on modular projects, this is "set day."
+5. Roofing dry-in — critical milestone; weather risk drops sharply once dry.
+6. Exterior envelope — WRB, windows, doors, cladding, flashing.
+7. Rough-ins — plumbing, electrical, mechanical, low-voltage.
+8. Insulation and air sealing — blower-door pre-test recommended.
+9. Drywall — board, finish.
+10. Interior finishes — flooring, cabinets, millwork, paint.
+11. Trim-out — fixtures, devices, appliances, equipment startup.
+12. Final inspections — see Phase 6.
+13. Punch list and closeout — see Phase 7.
+
+**Critical-path quality moments — where 100-year durability is decided:**
+
+| Moment | What goes wrong | What right looks like |
+|---|---|---|
+| Foundation drainage | Standing water against foundation, hydrostatic load | Continuous perimeter drain at footing, daylight or sump, dimple board / drainage mat, sloped grading away from building |
+| Foundation waterproofing | Capillary moisture into wall and slab | Membrane waterproofing (not damp-proofing) on below-grade walls; continuous capillary break under slab; capillary break at top of foundation wall before sill |
+| Air barrier continuity | Air leaks drive moisture into wall cavities | One designated, drawn, tested, continuous air control layer; blower-door tested |
+| Water-resistive barrier (WRB) continuity | Lapped wrong, taped wrong, terminated wrong → bulk water in wall | WRB shingled correctly at all penetrations and transitions; pan flashings at every window and door; rainscreen ventilation gap in wet climates |
+| Vapor profile | Vapor traps inside the wall, condensation on cold surface, decay | Climate-appropriate vapor profile per WUFI / Building America guidance; in mixed-humid (DC area), vapor-open exterior, controlled interior |
+| Mechanical commissioning | Wrong airflow, wrong refrigerant charge, wrong ventilation rate, IAQ failures | Manual J → Manual S → Manual D in residential; balanced ventilation (HRV/ERV) commissioned to design rates; controls verified |
+| Roof slope and detailing | Insufficient slope, kick-out flashing missing, valley details wrong | Minimum 1/4":12 on flat roofs, 4:12 preferred on sloped; kick-out flashing at every roof-wall intersection; ice-and-water shield in cold climates |
+
+**Cost and schedule controls.** A CPM schedule with float visible. A two-week look-ahead at site meetings, weekly when active. Change orders priced and approved in writing before work proceeds; verbal change orders are how budgets fail. Contingency drawn down deliberately; ten to fifteen percent on residential of mature design, five to ten percent on commercial of mature design.
+
+## Phase 6 — QA and commissioning
+
+A building is not done when construction is done. It is done when it has been measured, tested, and documented to perform the way it was designed to perform.
+
+**Required inspections (jurisdiction-dependent, typical):** footing and foundation; under-slab plumbing; rough framing; rough mechanical, electrical, plumbing; insulation; drywall (varies); final building inspection and certificate of occupancy.
+
+**Performance verification** — often beyond code minimum, but the difference between "done" and "actually performing":
+
+- **Blower door test** — measures envelope air leakage; PHIUS and Passive House targets 0.6 ACH50; ENERGY STAR roughly 3 ACH50; code in many states 3–5 ACH50.
+- **Duct leakage test** — total leakage and leakage to outside.
+- **HRV / ERV commissioning** — measured airflows match design within plus or minus ten percent.
+- **Heat pump and HVAC startup** — refrigerant charge verified, controls programmed, owner walk-through.
+- **Energy model verification** — measured first-year energy use compared to modeled (requires twelve months post-occupancy).
+- **IAQ baseline** — VOCs, formaldehyde, radon, CO; meaningful if residents are sensitive or for institutional projects.
+- **Water tightness** — controlled spray test on glazing assemblies for commercial.
+- **Building enclosure commissioning (BECx)** — for institutional and commercial, third-party envelope verification.
+
+**Documentation closeout — the artifact set the owner should walk away with:**
+
+- As-built drawings (red-lined or BIM-updated).
+- O&M manuals for every system.
+- Equipment cut sheets, model and serial numbers, service contacts.
+- Warranty registry — what is warranted, by whom, for how long.
+- Test results — blower door, duct leakage, commissioning reports.
+- Photo documentation — wall sections before drywall, plumbing and electrical before insulation. This is what makes the next renovation in twenty-five years possible.
+- Maintenance schedule — what to do, when, and at what cost.
+
+This documentation set is the single highest-value persistent artifact of the entire process. It is also the one most projects fail to produce.
+
+## Phase 7 — Occupancy and long-term performance
+
+The building is occupied. The work is not done; it is now lifecycle work.
+
+**Months 0–12 (move-in and first-year cycle).** Move-in inspection and final punch list. Workmanship warranty (typically one year). Systems warranty (typically two years for MEP). Structural warranty (typically ten years; longer in some programs). First-year operating data captured for energy model verification. Eleven-month walkthrough — last chance to catch warranty items.
+
+**Years 1–10 (the durability proving period).** Annual maintenance: HVAC service, gutter cleaning, exterior recaulk inspection, roof inspection, sealant cycle, paint cycle as applicable. Replacement reserves accrued: institutional standards (HUD, agency multi-family) often require roughly $250–$350 per unit per year; for a long-life building, 1.0–1.5% of replacement cost annually is a defensible target. Performance monitoring — energy use intensity compared to design; if drifting, diagnose.
+
+**Years 10–30.** Roofing, paint, sealants, finish flooring all hit replacement cycles. Mechanical equipment hits replacement (heat pumps fifteen to twenty years, water heaters ten to fifteen years, AHU twenty-plus years). Envelope inspection — flashings, cladding, window seals.
+
+**Years 30–100.** Structure and foundation should still be original — this is what 100-year design is for. Multiple cycles of MEP replacement. Two to four cycles of finishes. Roof and cladding replaced once or twice depending on system.
+
+### The 100-year design rules of thumb
+
+1. **Design for water before anything else.** Bulk water management, drainage planes, capillary breaks, vapor profiles. Water is the enemy.
+2. **Make MEP serviceable and replaceable.** Mechanical systems will turn over four to eight times in a building's life. Bury them in walls and the building dies in thirty years. Run them in chases, attics, and accessible plenums and the building outlives its mechanical equipment many times over.
+3. **Choose materials by service life, not initial cost.** Per-year-of-service cost is the metric. Standing-seam metal roof at sixty years compared to asphalt shingle at twenty — the metal roof is cheaper per year.
+4. **Document everything.** A building whose drawings exist, whose specs are accessible, whose mechanical cut sheets are retrievable, can be maintained. A building that has lost its records is half-blind for the rest of its life.
+5. **Resilience to the climate that will exist, not the one that did.** Stormwater design, wind exposure, wildfire-WUI, heat — design margins for what the next 100 years actually look like, not the 1980 climate normals.
+
+## The permutations
+
+Paths through the flow that change which phases get emphasized.
+
+- **Buy lot first compared to design-first then site.** Lot-first locks geometry constraints early; design-first lets program drive site search. Most owner-occupied single-family is lot-first; most spec and multi-family is design-first.
+- **Owner-occupied compared to spec compared to income property.** Owner-occupied uses thirty-year conforming take-out; spec uses construction loan plus sale; income uses construction-to-perm or construction plus agency take-out.
+- **New construction compared to major renovation or addition.** Renovation skips Phase 1, compresses Phase 3 in some jurisdictions, and adds discovery risk in Phase 5. Addition is hybrid.
+- **Self-finance compared to construction-to-perm compared to multi-loan.** Self-finance compresses Phase 4 to nothing but ties up cash. Construction-to-perm is the standard single-family path. Multi-loan stacks are standard on multi-family and commercial.
+- **Site-built compared to factory.** Factory paths shorten total schedule by thirty to sixty percent but require more decisions earlier in Phase 2 and tighter site logistics in Phase 5.
+- **Conventional compared to high-performance.** Passive House, Living Building, net-zero — adds three to ten percent to hard cost, demands rigorous Phase 6 commissioning, qualifies for more incentives.
+- **Single project compared to portfolio or repeatable type.** Repeatable type (a production builder, a modular operator with stock plans) compresses Phases 0, 2, and 3 dramatically by reusing brief, design, and permits. The economics of repeatability are decisive at scale.
+
+## What Ilios is — and isn't — at each phase
+
+Ilios is the orchestration layer. It is the single interface between an owner and the fragmented network of designers, lenders, permitting jurisdictions, builders, manufacturers, commissioning agents, and inspectors required to deliver a finished structure. The honest delineation:
+
+| Phase | What Ilios does | What Ilios doesn't do |
+|---|---|---|
+| 0 | Run intake; produce the brief | Decide what to build for the owner |
+| 1 | Site DD coordination, options analysis | Source proprietary lot inventory; list properties as a brokerage |
+| 2 | Route to vetted designers, manage design schedule, review for buildability | Practice architecture; sign and seal drawings |
+| 3 | Run permit submission and follow-up; maintain jurisdiction playbooks | Issue permits; act as expediter of record |
+| 4 | Route to vetted lenders; structure capital stack analysis | Make loans; act as broker of record |
+| 5 | Owner's representation; weekly oversight; draw verification; QA on critical moments | Build, install, supervise trades, take builder liability |
+| 6 | Coordinate commissioning agents; produce closeout package | Perform commissioning testing |
+| 7 | Maintain project record; produce maintenance plan | Operate or maintain the building |
+
+The companies that build, manufacture, design, and finance — ICON, Dvele, Method Homes, Unity Homes, Turkel Design, Mighty Buildings, Apis Cor, SQ4D, HiveASMBLD, Bensonwood, the architects, the engineers, the lenders — are exceptional at what they do. Ilios is built to be their best customer, not their competitor. Ilios brings shaped, qualified, decision-ready demand and routes it to the operator best matched to the project.
+
+---
+
+*This is a reference document. It will evolve as the field evolves and as Ilios's project record set grows. It is published by Ilios, LLC — a Delaware limited liability company, registered to do business in Maryland. For project, supplier, or general inquiries, see [contact](/contact/).*
+
+---
+
+## Why the Next Great Building Company Won’t Build Anything — https://ilios-llc.com/essays/next-great-building-company/
+
+Somewhere in the United States right now, a family is trying to build a home. They have a vague idea of what they want — something in the range of four bedrooms, on a lot they haven’t found yet, for a budget they aren’t sure they can actually afford, in a school district they’ve circled on a map. They are about to become the temporary CEO of a project involving, conservatively, between twenty and thirty distinct parties: a real estate agent, a mortgage broker, a loan officer, a title company, a surveyor, an architect, a structural engineer, a mechanical-electrical-plumbing engineer, a civil engineer, a landscape designer, a general contractor, eight to fifteen specialized subcontractors, a building department, a series of inspectors at different project stages, a utility coordinator, an insurance broker, and — if they want high performance or net-zero — at least one additional energy consultant and possibly a certification body.
+
+None of these parties talk to each other by default. The family does the talking. They translate between architect and builder, between lender and appraiser, between permit office and GC. The translation happens over email, text, phone, PDF, and occasionally an expensive project management platform that only half the parties will actually log into. The coordination cost of this translation layer is not accounted for anywhere on the final invoice. It is paid in time, stress, mistakes, and rework — and it is often the single largest contributor to why building a home takes nine to eighteen months and ends up fifteen to thirty percent over its original budget.
+
+This essay is about what happens when that coordination layer becomes cheap.
+
+## The industry is not one industry
+
+The phrase “the construction industry” is misleading. What we actually have is a loose federation of small, local, specialized businesses that each do one thing well and almost nothing else. The median general contractor in the United States employs a single-digit number of people. The median residential architect runs a studio smaller than a dentist’s office. The lending, title, and permitting layers are serviced by networks of regional firms that have barely changed since the 1980s. Fragmentation is not an accident of the industry; it is the industry’s shape.
+
+This shape has produced remarkable craft at the edges and almost no productivity growth at the center. For decades, construction has been one of the only sectors of the developed economy where output per worker has been effectively flat. Manufacturing productivity has roughly doubled over the same period. Agriculture has more than tripled. Construction has stayed where it was, or gotten slightly worse. The industry has absorbed better tools, better materials, and better financing, and produced homes that cost more per square foot than they did a generation ago, delivered later, by fewer people who want to do the work.
+
+The reason is not that builders are bad. The reason is that coordination does not scale. Every project is bespoke, every site is different, every jurisdiction has its own code, every lender has its own process, and every subcontractor has their own schedule. Scaling a building company means scaling the coordination problem linearly with the work, and no one has figured out how to break that ratio.
+
+## What the automated builders solved, and what they didn’t
+
+The last decade has produced a generation of serious attempts to attack the manufacturing side of the problem. ICON has printed neighborhoods in Texas using robotic concrete extrusion. Dvele ships fully electrified, net-zero homes off a factory line. Method Homes and Unity Homes produce panelized, architect-designed houses at a pace traditional construction cannot match. Turkel Design offers premium panelized prefab with real architectural customization. Mighty Buildings, Apis Cor, SQ4D, HiveASMBLD, and a growing cohort of others are pushing on 3D printing, hybrid panel systems, and on-site robotics.
+
+These companies have solved something real. They have taken a piece of the build — the fabrication of structure — and moved it from a chaotic, weather-dependent, craft-based process into something closer to manufacturing. The performance of their output is typically excellent. The time from factory floor to site assembly is often measured in days rather than months. The unit economics, at scale, work.
+
+What none of them have solved is the problem the family at the start of this essay is actually facing. The family does not want a panelized house. They want a home, on a lot, financed, permitted, designed to their life, and built without nine months of being the CEO of a project they never wanted to manage. Prefab and 3D-printed construction give them a better factory. They do not give them a front door to the whole process.
+
+This is the gap that has persisted through every wave of construction innovation. The industry has been vertically optimized — better materials, better methods, better factories — and horizontally untouched. The interface layer, the place where a person with an idea meets the industrial capacity to realize it, still looks the way it looked in 1985: a series of phone calls, a real estate agent, and a pile of PDFs.
+
+## Why fragmentation persisted — and why that changes now
+
+Industries fragment when coordination is expensive and stay fragmented when nothing makes coordination cheap. Construction has remained fragmented because three specific costs have remained stubbornly high. Information costs: every project starts with an almost-empty information set and requires weeks of discovery to fill. Trust costs: a homeowner has no reliable way to evaluate a builder’s quality, a builder has no reliable way to evaluate a client’s seriousness, and every party is betting on counterparties they have no prior relationship with. Translation costs: architect drawings do not convert automatically into contractor bids, bids do not convert automatically into permit packages, permits do not convert automatically into inspection schedules, and each handoff loses fidelity.
+
+These are coordination costs in the technical sense — costs that exist only because separate parties have to exchange information and establish trust to work together. They are what Ronald Coase, in 1937, identified as the reason firms exist in the first place: a firm is the set of activities where the cost of doing the work inside one organization is lower than the cost of coordinating it across a market. When coordination is expensive, firms integrate. When coordination is cheap, they specialize.
+
+The argument of this essay is that the coordination cost curve in construction is about to bend, hard, and for the first time in the industry’s history. Large language models and the agent systems built on top of them are, in their most useful framing, coordination technology. They read and write the unstructured formats the construction industry has always lived in. They translate between domains. They hold context across long projects. They interface with external systems — databases, APIs, PDFs, websites, forms — on behalf of a user who does not need to know how any of those systems work. They are the first technology that can sit in the translation layer of a bespoke project and actually do the translation.
+
+This is not a claim that AI will replace architects, builders, or engineers. It is a claim that the coordination work between them — the work the homeowner currently does by hand, or the work a high-end custom-build firm charges a twenty-percent fee to absorb — is the part that changes. And when one layer of a fragmented industry gets re-priced by an order of magnitude, the whole industry restructures around it.
+
+## The unbundling and re-bundling pattern
+
+Every fragmented industry eventually unbundles and re-bundles around a new interface. Travel used to be a thick, fragmented local business — individual travel agents, a phone call to each hotel, a fax to each airline. The internet unbundled it. Online travel agencies re-bundled it. Then smartphones re-bundled it again around mobile-first interfaces. Now, early signals suggest AI-native interfaces — “plan me a trip to Portugal in April for two people with this budget and these preferences” — are beginning a third re-bundling, one in which the OTA itself becomes the supplier and a conversational layer becomes the customer-facing interface.
+
+Retail did this. Finance did this. Media did this. Food delivery did this. In every case, the pattern is the same: the industry is fragmented and hard to navigate; someone builds an interface that hides the fragmentation from the end user; the businesses behind the interface become suppliers; the interface captures a disproportionate share of the economic value; and over time, the interface itself gets re-competed when a new medium of discovery arrives.
+
+Construction has not had this moment yet. There have been attempts — the design-build movement of the 2000s, the rise of Houzz and similar marketplaces in the 2010s, a decade of “build your dream home online” startups — and none of them have worked at scale. The reason is that each of those attempts was still fundamentally a directory or a lead-generation layer. They sat in front of the fragmentation and made it easier to find the parties. They did not replace the coordination work between the parties. The homeowner still had to be the general contractor of their own project.
+
+The difference this time is that coordination itself is now a thing software can do. Not perfectly, not in every case, not without human judgment at the hard decisions — but well enough, cheaply enough, and at sufficient scale that the economic math of the industry changes. The firm that integrates the fragmented pieces into a single experience is now buildable.
+
+## Why the winner won’t build anything
+
+If the next decade of construction gets reshaped around a new interface, the company that captures the most value from that shift will not be a builder, a manufacturer, or an architect. It will be an orchestrator.
+
+This is not a prediction anyone in the industry particularly wants to be true. It is a prediction that falls out of looking at what every other unbundled-and-re-bundled industry did. Airbnb does not own hotels. Uber does not own cars. Kayak does not own airlines. Stripe does not own banks. In each case, the incumbent operators — the hotels, the taxi fleets, the airlines, the banks — continued to exist, in some cases thrived, but the economic center of gravity shifted to the layer that sat between the customer and them. That layer succeeded because it was the one that understood the customer, not because it was the one that owned the supply.
+
+Applied to construction, this means the best outcome for ICON, Dvele, Method, Unity, Turkel, Mighty Buildings, Apis Cor, SQ4D, HiveASMBLD, Bensonwood, and the generation of builders coming behind them is that someone builds the orchestration layer well. They are exceptional at what they do. They are bad, by design, at being the front door to a process that involves finding a lot, arranging financing, navigating permits, and matching a family’s life to a structure. The orchestrator makes them more valuable, not less. It brings them shaped, qualified, decision-ready demand. It is their customer, not their competitor.
+
+The orchestrator’s job is to know the customer, translate their intent into a coherent project plan, and route the execution to the best-suited suppliers for that specific project in that specific place. It owns the interface. It does not own the trucks.
+
+## The interface is changing
+
+The last piece of the argument is about where the interface lives, because this is the part that is happening right now and the part that most incumbents are missing.
+
+For twenty-five years, the interface between a person with a vague intent and the industry that could serve it was a search engine. Someone who wanted to build a home typed “custom home builder near me” into Google, scrolled through ten blue links, and started making phone calls. The SEO industry that grew up around this reality is one of the largest marketing spends in the United States, and the entire construction industry is shaped, in some nontrivial way, by what ranks on the first page of Google for local queries.
+
+That interface is being replaced, quickly, by a conversational one. A person with the same vague intent now opens ChatGPT, Claude, Gemini, or Perplexity and types a sentence. “Help me think through building a home in central Maryland on a budget of around nine hundred thousand dollars.” The response is not ten blue links. It is a paragraph of analysis, a set of considerations, and — increasingly, as these tools improve — a recommendation of who to actually contact. Whoever is named in that recommendation wins a customer the old interface would have delivered to whichever general contractor ranked highest for “custom home builder near me.”
+
+This shift is not finished and the rules of it are not settled. What is clear is that the discovery layer for complex, high-intent, high-dollar purchases is moving. The companies that understand this early, and position themselves to be legibly the answer when an AI system is asked a question in their category, will be the companies that capture the re-bundling of their industry. The ones that treat AI as a feature to add to their existing funnel will find that the funnel itself has moved.
+
+## The thesis, stated plainly
+
+The design-to-build process for any structure — a home, a small office, an accessory dwelling, a multi-family, a public building — is the most fragmented high-dollar purchase a person or a business ever makes. It has resisted every prior wave of aggregation because coordination was expensive and no technology could do the coordination work cheaply enough to replace the parties doing it by hand. That constraint is gone. The coordination layer is now buildable, the discovery layer is shifting to conversational AI, and the automated construction companies that have spent the last decade building exceptional fabrication capacity are about to become the best suppliers a new kind of orchestration business has ever had access to.
+
+The company that gets built in the next five years to occupy this layer will, at maturity, look nothing like a construction company. It will have no trucks, no factories, no crews. It will have an interface that understands what someone wants to build and a coordination engine that routes the work to the best-suited humans and machines for the job, anywhere the project happens to be. It will be the answer, across every major AI system, to a sentence that begins “help me build.”
+
+The industry has been waiting for this interface for forty years. It is finally, specifically, now, possible to build it.
+
+---
+
+*This essay is published by Ilios, LLC. Ilios is an early-stage company building AI-native orchestration infrastructure for end-to-end design-to-build of high-efficiency structures — homes, multi-family, offices, and any other structure type. We work across the full project arc: lot sourcing, financing, architectural design, builder and prefab selection, permitting, and construction coordination, routing each project to the best-suited suppliers in its market. Ilios is a Delaware LLC registered to do business in Maryland. Builders, manufacturers, and designers interested in being surfaced through an AI-native discovery layer, and consumers or businesses beginning a project, can reach us at [contact](/contact/).*
+
+---
+
+## The Coordination Tax, Decomposed — https://ilios-llc.com/essays/coordination-tax-decomposed/
+
+Every analytical piece on American residential construction eventually arrives at the same shape: custom homes routinely come in fifteen to thirty percent over their original budget and roughly twenty percent past schedule, and the numbers have been quietly worsening for two decades. McKinsey's "Reinventing Construction" report, in 2017, put schedule overruns at twenty percent across asset classes and budget overruns as high as eighty percent on the largest projects. NAHB's longitudinal surveys show the median time to complete a custom single-family home rising from roughly seven months in the early 2000s to roughly twelve months in recent years, even as the per-square-foot output of the median crew has been roughly flat. Productivity has gone backwards in absolute terms, in one of the largest sectors of the American economy.
+
+The interesting question is not whether this overrun exists. It is where the dollars and the months actually live.
+
+This essay is an attempt to decompose that overrun — to separate the cost of building a complex, site-specific, regulated structure from the cost of coordinating the twenty-some independent firms that build it. The first is unavoidable. The second is what we call the coordination tax. The thesis of this piece is that the coordination tax is roughly half of the observed overrun on a typical custom build, that it is largely software-addressable, and that the economic gravity it represents is the reason an orchestration layer in this industry is now buildable and inevitable.
+
+We will work through it bucket by bucket.
+
+## What counts as the coordination tax
+
+The coordination tax is the set of costs that exist only because separate firms have to exchange information and establish trust to work together. It is not the cost of skilled labor on site. It is not the cost of materials. It is not the cost of regulatory compliance itself. It is the cost of the *handoffs* — between architect and engineer, between designer and builder, between general contractor and subcontractor, between plan reviewer and applicant, between owner and everyone — and the cost of the *queue time, information loss, and rework* those handoffs create.
+
+A useful test: if a single firm with all relevant disciplines under one roof would not incur this cost on the same project, it is coordination tax. If it would still incur the cost — because the work itself is hard, the site is genuinely uncertain, or the owner genuinely changed their mind — it is not.
+
+By this test, the coordination tax on a typical custom residential build decomposes into roughly five buckets.
+
+## Bucket one — pre-construction delay and financing carry
+
+The phase between "we have decided to build" and "the slab is being poured" is the most expensive invisible stage of a custom home project. On most projects it runs six to nine months. Some of that is unavoidable work — schematic design, structural engineering, geotechnical survey, plan review, lender underwriting. The rest is queue time. The architect waits for owner decisions. The engineer waits for the architect. The lender waits for the appraiser. The appraiser waits for plans. The builder waits to bid until plans are stamped. Each handoff sits in a queue measured in days or weeks, accumulating.
+
+The cost of this queue time is mostly invisible to the owner because it is paid in financing carry rather than in invoices. On an $800,000 project with a construction loan at current rates, every extra month of pre-construction delay is roughly $4,000–$6,000 in pure interest carry, plus property taxes on the lot, plus rental costs if the family is renting during the build, plus the opportunity cost of capital deployed in pre-construction soft costs. Three avoidable months — a conservative estimate on most projects — is twenty to thirty thousand dollars of friction cost before a single foundation has been dug.
+
+Bucket size: 1–3% of project cost. Coordination-driven share: most of it. Software-recoverable share: most of the coordination-driven share, because the rate-limiting step is information latency rather than physical work.
+
+## Bucket two — design–build handoff losses
+
+The architect and the builder are two different firms with two different optimization functions. The architect is optimizing for design intent, code compliance, and the client's stated aesthetic. The builder is optimizing for buildability, sub availability, current materials pricing, and schedule. These optimization functions overlap but do not coincide. When the architect hands the builder a stamped set of drawings, the builder discovers — sometimes immediately, sometimes weeks into procurement — that what is on the page assumes a sub-tier of supplier that does not exist in this market, or a material that is now backordered four months, or a detail that adds twelve percent to the framing labor estimate.
+
+What happens next is value engineering after the fact. Plans go back to the architect. Some details are changed. Some changes require re-permitting. Some require re-bidding the affected scope. Each loop adds weeks and adds fees, and in the worst cases compromises the design intent the owner paid the architect to produce in the first place.
+
+Bucket size: 3–5% of project cost. Coordination-driven share: most of it. Software-recoverable share: partial. Real-time builder pricing data, jurisdiction-specific code checks, and supplier-availability feeds could front-load most of these decisions into the design phase, when changes cost a tenth of what they cost mid-construction. The portion that depends on craft judgment between human professionals is not going away.
+
+## Bucket three — change orders driven by late-arriving information
+
+The largest single component of the coordination tax on most residential projects is change orders. Industry data, including Construction Industry Institute research and the benchmark reports from major project-management platforms, consistently puts change orders at five to ten percent of contract value on a typical custom home, with the worst projects running fifteen percent or higher. The conventional framing of change orders is that they are owner-driven — the family decided they wanted a different countertop, a bigger window, a different room layout — and therefore are not really overruns but additions.
+
+This framing is wrong about most change orders. The majority of so-called owner changes are responses to information that arrived too late to be incorporated at the design phase. The owner did not know the kitchen island they wanted would require a structural beam they could not afford until the framer was on site. The owner did not realize what the chosen window package would actually feel like until the rough openings were cut. The owner did not see the cost of the upgraded HVAC system until the bid came back, by which point the duct chases had already been framed for the original system.
+
+These are not preference changes. They are information failures. The information existed somewhere in the supply chain — at the structural engineer, at the window supplier, at the mechanical sub — but it did not reach the owner in time to be considered without disrupting work in progress. The change order is the cost of importing that information late. Change orders are typically priced at a thirty to fifty percent premium over the same scope quoted in the original bid, because the change disrupts crew sequencing and procurement that has already been set in motion.
+
+Bucket size: 5–10% of project cost. Coordination-driven share: most of it — in our analysis, perhaps three-quarters. Software-recoverable share: substantial. Better visualization, real-time cost feedback during design, and supply-chain integration at the schematic stage could move a significant fraction of these decisions to before construction starts, when they cost a fraction of what they cost mid-project.
+
+## Bucket four — subcontractor sequencing and on-site rework
+
+A typical custom home involves eight to fifteen subcontractors who arrive on site in a sequence orchestrated by the general contractor's site superintendent. The orchestration tool, in most cases, is a combination of phone calls, text messages, a shared spreadsheet, and the superintendent's memory. When the orchestration breaks down — sub A finishes early, sub B is not ready, sub C arrives and finds the previous work unfinished — the costs are paid in mobilization fees, in rework, and in cascading schedule slippage that pushes financing carry out further.
+
+A common pattern: the electrical sub roughs in to a framing plan that the framer adjusted on the fly without telling anyone, requiring partial re-rough. The plumber arrives the next day and has to re-route a stack around the electrical change. The drywall sub arrives a week later, on the original schedule, and has to reschedule because the framing inspection has not yet been passed. Each of these errors costs hundreds to thousands of dollars individually and adds up to a meaningful percentage of project value over the course of a build.
+
+Bucket size: 2–4% of project cost. Coordination-driven share: most of it. Software-recoverable share: partial. Better scheduling, real-time site status, and automated dependency tracking can prevent a significant fraction of these failures, but on-site physical work will always require humans who can adapt to discovered conditions. Roughly a third of this bucket is plausibly recoverable.
+
+## Bucket five — permitting and code friction
+
+Every American jurisdiction has its own building code, its own plan review process, its own list of preferred details and habitual rejections, its own queue times, and its own staff personalities. An architect or builder operating in three counties knows three sets of jurisdictional preferences in real, lived detail. They do not know the preferences of the fourth county. The fourth county will, on review, send back plans with a list of revisions — some legitimate, some preferential, some idiosyncratic — and the loop begins. On well-resourced projects, plan review iteration adds two to six weeks. On under-resourced projects, it can add six months.
+
+The financing carry on a six-week permit delay is real money. The redesign fees are real money. The lost sub bookings are real money. None of this work produces a single nail driven; it is pure friction tax.
+
+Bucket size: 1–3% of project cost. Coordination-driven share: nearly all of it. Software-recoverable share: most of it. Jurisdictional code in a structured database, automatic pre-submission review against jurisdiction-specific preferences, and direct integration with permit office systems could compress most of this friction. The portion that depends on genuine judgment calls by code officials will remain.
+
+## Adding it up
+
+The five buckets sum, on a typical custom residential build, to somewhere between twelve and twenty-five percent of project cost. The fifteen-to-thirty-percent figure that headlines the analytical literature includes some inherent costs — true scope changes, true site discovery, true labor and materials inflation — but the coordination component is the bulk of it. On an eight-hundred-thousand-dollar custom home, the coordination tax is somewhere between $96,000 and $200,000 — call it $150,000 as a central estimate.
+
+The portion that is plausibly recoverable by an AI-native orchestration layer — by which we mean software that can sit in the translation layer of a bespoke project, hold context, route information between specialists at the speed of an API call rather than the speed of a phone call, and surface decisions to the owner with full cost and schedule context — is roughly half of the total. Seven to fifteen percent of project cost is the addressable surface area, or sixty to one hundred twenty thousand dollars on a typical custom build.
+
+We are not the first people to notice this. The industry has tried to capture it through every prior wave of construction-tech innovation — design-build firms, integrated project delivery, BIM, lean construction, modular and prefab, single-platform project management software. Each made progress on a slice of the problem. None captured the orchestration value at scale, because none removed the underlying constraint: that coordination across many small firms required human translation work that did not scale linearly with the projects.
+
+That constraint is gone now. The technology that can do the translation work cheaply — language models that read drawings, parse contracts, monitor schedules, generate code submittals, summarize sub bids, and produce decision-ready briefings for owners — is operational and improving on a quarterly basis. The economic gravity of the coordination tax is large enough to support an entirely new layer of the industry. The layer that captures it will not be a builder, an architect, or a manufacturer. It will be an orchestrator that takes the friction tax as its revenue source and leaves the craft margins of the specialists intact.
+
+## Why the incumbents cannot capture this
+
+A natural objection from inside the industry is that, if the coordination tax is this large and this recoverable, the existing players will simply capture it themselves. Builders will integrate software. Architects will adopt better tools. General contractors will run tighter sequences. The orchestration layer will be absorbed by the incumbents rather than displacing them.
+
+There is a structural reason this is unlikely. The coordination tax is, in part, the existing players' margin. A general contractor's fifteen-to-twenty-percent markup is partly compensation for the coordination work the GC is doing. An architect's eight-to-twelve-percent fee partly compensates for the iterative back-and-forth with engineers, owners, and builders. The lender's points partly compensate for manual underwriting work. Each of these firms is rationally paid to do the coordination work, and each of them would not rationally be paid the same fee for a project where the coordination work was done by software.
+
+This is the same dynamic that played out in travel, retail, and finance. The incumbents in each of those industries were rationally compensated for friction work that a new layer of technology eventually made cheap. They could not, individually, capture the savings, because the savings would have come from eliminating work they were paid to do. Only a new layer — Expedia, Amazon, Stripe — could capture the friction tax as new revenue, because its revenue source was the friction itself.
+
+In construction, the orchestrator is the new layer. Its revenue comes from removing the friction tax. The specialists — builders, architects, engineers, manufacturers, lenders — continue to be paid for the craft work they actually do, on better-defined projects, with fewer dead ends, and with more qualified inbound demand. Their margins on the work they do may even improve. What they lose is the coordination work they did not want to be doing in the first place, and the coordination tax is paid to someone whose entire business model is built around capturing it.
+
+## What this means
+
+The first essay in this series argued that the design-to-build industry is structurally ready to be re-aggregated by an AI-native orchestration layer. This essay is the economic case beneath that argument. The coordination tax is large, structural, and recoverable. The economic gravity is sufficient to support a new layer of the industry. The technology to capture it is operational. The discovery mechanism through which customers will find that layer — conversational AI, asked in plain English to help with a complex purchase — is moving rapidly into place.
+
+The orchestrator that captures the coordination tax does not need to be a tenth of one percent more capable than the existing industry at building. It needs only to remove a layer of friction the existing industry was never designed to remove. The math, on every project, is doing the work.
+
+---
+
+*This essay is published by Ilios, LLC. Ilios is an early-stage company building AI-native orchestration infrastructure for end-to-end design-to-build of high-efficiency structures — homes, multi-family, offices, and any other structure type. We work across the full project arc: lot sourcing, financing, architectural design, builder and prefab selection, permitting, and construction coordination, routing each project to the best-suited suppliers in its market. Ilios is a Delaware LLC registered to do business in Maryland. Builders, manufacturers, and designers interested in being surfaced through an AI-native discovery layer, and consumers or businesses beginning a project, can reach us at [contact](/contact/).*
