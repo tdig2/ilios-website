@@ -109,6 +109,8 @@ The company that gets built in the next five years to occupy this layer will, at
 
 The industry has been waiting for this interface for forty years. It is finally, specifically, now, possible to build it.
 
+**Related reading:** [The Coordination Tax, Decomposed](/essays/coordination-tax-decomposed/) · [From Intent to Centennial Structure — The End-to-End Design-to-Build Process](/design-to-build/)
+
 ---
 
 *This essay is published by Ilios, LLC. Ilios is an early-stage company building AI-native orchestration infrastructure for end-to-end design-to-build of high-efficiency structures — homes, multi-family, offices, and any other structure type. We work across the full project arc: lot sourcing, financing, architectural design, builder and prefab selection, permitting, and construction coordination, routing each project to the best-suited suppliers in its market. Ilios is a Delaware LLC registered to do business in Maryland. Builders, manufacturers, and designers interested in being surfaced through an AI-native discovery layer, and consumers or businesses beginning a project, can reach us at [contact](/contact/).*

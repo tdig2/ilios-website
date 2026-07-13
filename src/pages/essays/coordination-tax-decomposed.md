@@ -109,9 +109,11 @@ In construction, the orchestrator is the new layer. Its revenue comes from remov
 
 ## What this means
 
-The first essay in this series argued that the design-to-build industry is structurally ready to be re-aggregated by an AI-native orchestration layer. This essay is the economic case beneath that argument. The coordination tax is large, structural, and recoverable. The economic gravity is sufficient to support a new layer of the industry. The technology to capture it is operational. The discovery mechanism through which customers will find that layer — conversational AI, asked in plain English to help with a complex purchase — is moving rapidly into place.
+[The first essay in this series](/essays/next-great-building-company/) argued that the design-to-build industry is structurally ready to be re-aggregated by an AI-native orchestration layer. This essay is the economic case beneath that argument. The coordination tax is large, structural, and recoverable. The economic gravity is sufficient to support a new layer of the industry. The technology to capture it is operational. The discovery mechanism through which customers will find that layer — conversational AI, asked in plain English to help with a complex purchase — is moving rapidly into place.
 
 The orchestrator that captures the coordination tax does not need to be a tenth of one percent more capable than the existing industry at building. It needs only to remove a layer of friction the existing industry was never designed to remove. The math, on every project, is doing the work.
+
+**Related reading:** [Why the Next Great Building Company Won’t Build Anything](/essays/next-great-building-company/) · [From Intent to Centennial Structure — The End-to-End Design-to-Build Process](/design-to-build/)
 
 ---
 

@@ -368,6 +368,8 @@ Ilios is the orchestration layer. It is the single interface between an owner an
 
 The companies that build, manufacture, design, and finance — ICON, Dvele, Method Homes, Unity Homes, Turkel Design, Mighty Buildings, Apis Cor, SQ4D, HiveASMBLD, Bensonwood, the architects, the engineers, the lenders — are exceptional at what they do. Ilios is built to be their best customer, not their competitor. Ilios brings shaped, qualified, decision-ready demand and routes it to the operator best matched to the project.
 
+**Related reading:** [Why the Next Great Building Company Won’t Build Anything](/essays/next-great-building-company/) · [The Coordination Tax, Decomposed](/essays/coordination-tax-decomposed/)
+
 ---
 
 *This is a reference document. It will evolve as the field evolves and as Ilios's project record set grows. It is published by Ilios, LLC — a Delaware limited liability company, registered to do business in Maryland. For project, supplier, or general inquiries, see [contact](/contact/).*
